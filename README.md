@@ -1,7 +1,8 @@
 # Penalty Lab – Soccer Penalty Kick Simulator
 
 ## Demo Video
-[Demo video link – coming soon]
+
+[Watch the Penalty Lab Demonstration](https://youtu.be/DJaAuK0psig)
 
 ## Project Description
 
